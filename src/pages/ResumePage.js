@@ -3,6 +3,12 @@ import { EMAIL, GITHUB, LINKEDIN } from '../data/links';
 
 const experience = [
   {
+    when: 'Summer 2027',
+    where: 'Home Depot',
+    role: 'Incoming Software Engineer Intern',
+    text: 'Eleven-week summer internship.',
+  },
+  {
     when: '2025 to now',
     where: 'MUX Web Studio',
     role: 'Founder and Lead Developer',
@@ -12,12 +18,6 @@ const experience = [
       ['Lumina Electric', 'A company site with service pages, service-area lookup, appointment requests and reviews, built with React and Tailwind.'],
       ['Summer Crest mobile', 'A React Native prototype for school dates, tuition and conference booking, built with Expo.'],
     ],
-  },
-  {
-    when: '2019 to now',
-    where: 'CarMax',
-    role: 'Lead Transaction Support Analyst',
-    text: 'Analyze KPIs, troubleshoot systems and support cross-functional teams using Salesforce and Power BI.',
   },
 ];
 

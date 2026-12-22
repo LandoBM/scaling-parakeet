@@ -32,6 +32,12 @@ const path = [
     text: "Computer science, in progress. Right now that means AI, data structures and algorithms.",
     doodle: '50,12 100,36 50,60 0,36 50,12|22,48 22,76 50,90 78,76 78,48|92,40 92,78',
   },
+  {
+    year: '2027',
+    title: 'Home Depot',
+    text: 'Incoming software engineer intern, joining for summer 2027.',
+    doodle: '0,52 50,6 100,52|14,42 14,96 86,96 86,42|40,96 40,62 60,62 60,96',
+  },
 ];
 
 function Lines({ as: Tag = 'h2', lines }) {
@@ -82,8 +88,9 @@ function JourneyPage() {
             then into real client work, which became <span className="nowrap" data-ink="under">MUX Web Studio</span>.
           </p>
           <p>
-            By day I'm a Lead Transaction Support Analyst at CarMax, and I'm earning a master's in
-            computer science at <span className="nowrap" data-ink="under">Emory</span>. Away from the keyboard I'm
+            I'm earning a master's in computer science
+            at <span className="nowrap" data-ink="under">Emory</span>, and in summer 2027 I join Home Depot as
+            a software engineer intern. Away from the keyboard I'm
             in the gym, filming lifestyle content or building something for my own brand.
           </p>
         </div>
@@ -118,7 +125,7 @@ function JourneyPage() {
       </section>
 
       <div className="gap" data-ink="thread" aria-hidden="true"
-        data-path="72,0 82,24 60,40 52,58 60,66 63,50 50,46 20,64 5,80 8,98" />
+        data-path="26,0 44,14 66,26 60,40 52,58 60,66 63,50 50,46 20,64 5,80 8,98" />
 
       <section className="work" id="work">
         <Lines lines={["What I've built"]} />

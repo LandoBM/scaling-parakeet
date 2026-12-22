@@ -67,7 +67,7 @@ function JourneyPage() {
       <section className="hero" data-pad>
         <p className="hello">hi, I'm</p>
         <h1 aria-label="Landon Murray"><span className="name" data-ink="name" data-intro /></h1>
-        <p className="tagline">I build web and mobile apps for small businesses and schools.</p>
+        <p className="tagline">You bring the scribble. I'll write the code.</p>
         <p className="sub">Full-stack engineer in Atlanta and founder of MUX Web Studio.</p>
         <div className="actions">
           <Link className="button" to="/portfolio">See my work</Link>

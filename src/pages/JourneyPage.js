@@ -136,10 +136,12 @@ function JourneyPage() {
               <h3>{project.title} <span>{project.year}</span></h3>
               <p>{project.text}</p>
               <p className="stack">{project.stack}</p>
-              <p className="card-links">
-                {project.live && <a href={project.live} aria-label={`Visit ${project.title}`}>Visit site</a>}
-                <a href={project.code} aria-label={`${project.title} code on GitHub`}>View code</a>
-              </p>
+              {(project.live || project.code) && (
+                <p className="card-links">
+                  {project.live && <a href={project.live} aria-label={`Visit ${project.title}`}>Visit site</a>}
+                  {project.code && <a href={project.code} aria-label={`${project.title} code on GitHub`}>View code</a>}
+                </p>
+              )}
               <span className="tick" data-ink="tick" aria-hidden="true" />
             </li>
           ))}

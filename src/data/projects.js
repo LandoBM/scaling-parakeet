@@ -1,13 +1,21 @@
+import laFitness from '../images/work/la-fitness.webp';
 import roava from '../images/work/roava.webp';
 import summercrestWeb from '../images/work/summercrest-web.webp';
 import summercrestApp from '../images/work/summercrest-app.webp';
 import lumina from '../images/work/lumina.webp';
-import iwanna from '../images/work/iwanna.webp';
 import minder from '../images/work/minder.webp';
 
 // Newest first. The page shows whatever is in this list, so adding a project
-// here is all it takes. Leave out `live` when there is no public link.
+// here is all it takes. Leave out `live` or `code` when there is no public link.
 const projects = [
+  {
+    title: 'LA Fitness redesign',
+    year: '2026',
+    image: laFitness,
+    alt: 'Redesigned gym app home and reserve screens, black with gold buttons',
+    text: 'My unofficial concept for the member app. Check in at the last gym you visited, book courts and training, and find classes.',
+    stack: 'React, interactive prototype',
+  },
   {
     title: 'Roava',
     year: '2026',
@@ -44,15 +52,6 @@ const projects = [
     text: 'A prototype companion app where parents reach school dates, tuition and conference booking.',
     stack: 'React Native, Expo, TypeScript',
     code: 'https://github.com/LandoBM/redesigned-octo-parakeet',
-  },
-  {
-    title: 'iWanna',
-    year: '2023',
-    image: iwanna,
-    alt: 'iWanna marketplace listing page',
-    text: 'A marketplace where people list items for sale and message the seller. Built with a team.',
-    stack: 'Node.js, Express, MySQL, Sequelize',
-    code: 'https://github.com/LandoBM/iWanna',
   },
   {
     title: 'Minder',
